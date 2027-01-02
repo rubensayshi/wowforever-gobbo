@@ -1,0 +1,1 @@
+var e=`/wowforever-gobbo/assets/2026-11-30T09-12-07Z-0lBasycq.json`;export{e as default};
